@@ -1,6 +1,6 @@
 # Allianz Gestão Empresarial — Dashboard Executivo
 
-Dashboard executivo das unidades Bom Clima e Cajamar, com módulos de Financeiro, DRE,
+Dashboard executivo das unidades Bom Clima, Cajamar e Cumbica, com módulos de Financeiro, DRE,
 Análise de clientes e Vendas, além do módulo Comparação entre unidades (acesso mestre).
 Período: Set–Nov/2026.
 
